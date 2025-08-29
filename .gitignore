@@ -1,0 +1,95 @@
+# Dependencies
+node_modules/
+
+# Production build
+build/
+
+dist/
+.tmp/
+.temp/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic reports (https://nodejs.org/api/report.html)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage
+coverage/
+*.lcov
+
+# Testing / Cypress
+cypress/videos/
+cypress/screenshots/
+.cypress-cache/
+
+# Environment variables
+.env
+.env.*.local
+
+# Local config
+*.local
+
+# Parcel / Vite / CRA caches
+.cache/
+.parcel-cache/
+.eslintcache
+
+# Style caches
+.postcss-cache/
+
+# Tailwind
+.tailwindcache/
+
+# Temporary files
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+
+# OS-specific
+Desktop.ini
+$RECYCLE.BIN/
+
+# Storybook
+storybook-static/
+.out/
+
+# Yarn
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+
+# NPM lock (optional – uncomment if you prefer yarn/pnpm only)
+# package-lock.json
+
+# Images/asset builds
+*.map
+
+# OneDrive sync artifacts
+*.lnk
+~$*
